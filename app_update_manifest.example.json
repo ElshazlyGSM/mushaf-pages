@@ -1,25 +1,25 @@
 
 {
-  "latest_version": "2.4.7",
+  "latest_version": "2.5.1",
   "title": "تحديث جديد متاح",
   "title_en": "New Update Available",
   "message": "اكتشف المميزات الجديدة في نور القرآن، واستمتع بتجربة أفضل مع تحسينات وتطويرات جديدة.",
   "message_en": "Discover the latest features in Noor Al-Quran and enjoy an improved experience with new enhancements.",
   "whats_new": [
-    "إضافة ودجت لشاشة القفل تعرض الوقت المتبقي على موعد الصلاة القادمة.",
-    "إضافة تلوين حروف التجويد في مصحف المدينة المنورة.",
-    "إضافة حلقات جديدة في السيرة النبوية.",
-    "تحسينات وتطويرات على مصحف الشمرلي.",
-    "تحسين وتطوير أقسام الحج والعمرة ومحاسبة النفس.",
-    "تحسينات عامة وإصلاحات لرفع كفاءة التطبيق وتحسين تجربة الاستخدام."
+    "إضافة ميزة التسميع الصوتي للقرآن الكريم مع إمكانية استخدامها دون اتصال بالإنترنت.",
+    "تطوير السبحة الإلكترونية وإضافة ميزة التسبيح بالصوت.",
+    "إصلاح مشكلة التمرير في مصحف القراءة المستمرة.",
+    "إصلاحات وتحسينات في مصحف المدينة المنورة.",
+    "تحسينات وإصلاحات في مصحف الشمرلي ومصحف القراءة المستمرة.",
+    "تحسينات عامة وإصلاحات لرفع كفاءة التطبيق وتوفير تجربة استخدام أفضل."
   ],
   "whats_new_en": [
-    "Added a Lock Screen widget displaying the time remaining until the next prayer.",
-    "Added color-coded Tajweed letters to the Madinah Mushaf.",
-    "Added new episodes to the Prophet's Biography (Seerah).",
-    "Enhanced and improved the Shamarly Mushaf.",
-    "Improved the Hajj & Umrah and Self-Accountability sections.",
-    "General improvements and bug fixes for a better app experience."
+    "Added offline voice-based Quran recitation memorization (Tasmee) feature.",
+    "Enhanced the digital Tasbeeh and added voice-based counting.",
+    "Fixed scrolling issues in the Continuous Reading Mushaf.",
+    "Improvements and bug fixes in the Madinah Mushaf.",
+    "Enhancements and fixes in the Shamarly Mushaf and Continuous Reading Mushaf.",
+    "General improvements and bug fixes for better app performance and user experience."
   ],
   "force_update": false,
   "remind_later_enabled": true,
