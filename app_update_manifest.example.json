@@ -1,25 +1,24 @@
 
 {
-  "latest_version": "2.5.1",
+  "latest_version": "2.5.2",
+  "platforms": ["android"],
   "title": "تحديث جديد متاح",
   "title_en": "New Update Available",
-  "message": "اكتشف المميزات الجديدة في نور القرآن، واستمتع بتجربة أفضل مع تحسينات وتطويرات جديدة.",
-  "message_en": "Discover the latest features in Noor Al-Quran and enjoy an improved experience with new enhancements.",
+  "message": "استمتع بتحسينات جديدة في التسميع الصوتي والسبحة ومشاركة الآيات، مع إصلاحات وتطويرات في التطبيق.",
+  "message_en": "Enjoy improvements to Quran recitation, Tasbeeh, and verse sharing, along with bug fixes and enhancements.",
   "whats_new": [
-    "إضافة ميزة التسميع الصوتي للقرآن الكريم مع إمكانية استخدامها دون اتصال بالإنترنت.",
-    "تطوير السبحة الإلكترونية وإضافة ميزة التسبيح بالصوت.",
-    "إصلاح مشكلة التمرير في مصحف القراءة المستمرة.",
-    "إصلاحات وتحسينات في مصحف المدينة المنورة.",
-    "تحسينات وإصلاحات في مصحف الشمرلي ومصحف القراءة المستمرة.",
-    "تحسينات عامة وإصلاحات لرفع كفاءة التطبيق وتوفير تجربة استخدام أفضل."
+    "تحسين التسميع الصوتي للقرآن من المصحف والوضع العام.",
+    "تطوير التسبيح بالصوت وإضافة أيقونة عائمة للسبحة.",
+    "إضافة نسخ الآيات من البحث وتصميمات جديدة لمشاركتها.",
+    "تحسين الراديو وإصلاح التهنيج في شاشة القبلة.",
+    "تحسينات عامة وإصلاحات للأداء."
   ],
   "whats_new_en": [
-    "Added offline voice-based Quran recitation memorization (Tasmee) feature.",
-    "Enhanced the digital Tasbeeh and added voice-based counting.",
-    "Fixed scrolling issues in the Continuous Reading Mushaf.",
-    "Improvements and bug fixes in the Madinah Mushaf.",
-    "Enhancements and fixes in the Shamarly Mushaf and Continuous Reading Mushaf.",
-    "General improvements and bug fixes for better app performance and user experience."
+    "Improved Quran voice recitation testing.",
+    "Enhanced voice Tasbeeh with a floating icon.",
+    "Added verse copying from search and new sharing designs.",
+    "Improved Radio playback and fixed Qibla screen freezing.",
+    "General performance improvements and bug fixes."
   ],
   "force_update": false,
   "remind_later_enabled": true,
