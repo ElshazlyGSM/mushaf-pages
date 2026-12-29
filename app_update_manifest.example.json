@@ -1,24 +1,21 @@
-
 {
-  "latest_version": "2.5.2",
+  "latest_version": "2.5.3",
   "platforms": ["android"],
   "title": "تحديث جديد متاح",
   "title_en": "New Update Available",
-  "message": "استمتع بتحسينات جديدة في التسميع الصوتي والسبحة ومشاركة الآيات، مع إصلاحات وتطويرات في التطبيق.",
-  "message_en": "Enjoy improvements to Quran recitation, Tasbeeh, and verse sharing, along with bug fixes and enhancements.",
+  "message": "استمتع بإضافة أسماء الله الحسنى مع شرح معانيها، ووصف رسول الله ﷺ مع شرح تفصيلي، وتحسينات جديدة في التسميع والتسبيح الصوتي.",
+  "message_en": "Enjoy Allah's Beautiful Names with explanations, a detailed description of Prophet Muhammad ﷺ, and improvements to voice Quran recitation and Tasbeeh.",
   "whats_new": [
-    "تحسين التسميع الصوتي للقرآن من المصحف والوضع العام.",
-    "تطوير التسبيح بالصوت وإضافة أيقونة عائمة للسبحة.",
-    "إضافة نسخ الآيات من البحث وتصميمات جديدة لمشاركتها.",
-    "تحسين الراديو وإصلاح التهنيج في شاشة القبلة.",
-    "تحسينات عامة وإصلاحات للأداء."
+    "إضافة أسماء الله الحسنى مع شرح معانيها.",
+    "إضافة وصف رسول الله ﷺ مع شرح تفصيلي.",
+    "تحسين ميزة التسميع والتسبيح باستخدام الصوت.",
+    "تحسينات عامة في الأداء وتجربة الاستخدام."
   ],
   "whats_new_en": [
-    "Improved Quran voice recitation testing.",
-    "Enhanced voice Tasbeeh with a floating icon.",
-    "Added verse copying from search and new sharing designs.",
-    "Improved Radio playback and fixed Qibla screen freezing.",
-    "General performance improvements and bug fixes."
+    "Added Allah's Beautiful Names with explanations of their meanings.",
+    "Added a detailed description of Prophet Muhammad ﷺ.",
+    "Improved voice Quran recitation and voice Tasbeeh.",
+    "General performance and user experience improvements."
   ],
   "force_update": false,
   "remind_later_enabled": true,
