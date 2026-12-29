@@ -3,18 +3,20 @@
   "platforms": ["android"],
   "title": "تحديث جديد متاح",
   "title_en": "New Update Available",
-  "message": "استمتع بإضافة أسماء الله الحسنى مع شرح معانيها، ووصف رسول الله ﷺ مع شرح تفصيلي، وتحسينات جديدة في التسميع والتسبيح الصوتي.",
-  "message_en": "Enjoy Allah's Beautiful Names with explanations, a detailed description of Prophet Muhammad ﷺ, and improvements to voice Quran recitation and Tasbeeh.",
+  "message": "استمتع بأسماء الله الحسنى وشرح معانيها، ووصف رسول الله ﷺ، وتطوير ميزة اختبر حفظك بمستويات وأسئلة جديدة، مع تحسينات التسميع والتسبيح الصوتي.",
+  "message_en": "Enjoy Allah's Beautiful Names with explanations, a detailed description of Prophet Muhammad ﷺ, new levels and questions in Test Your Memorization, and improvements to voice Quran recitation and Tasbeeh.",
   "whats_new": [
     "إضافة أسماء الله الحسنى مع شرح معانيها.",
     "إضافة وصف رسول الله ﷺ مع شرح تفصيلي.",
     "تحسين ميزة التسميع والتسبيح باستخدام الصوت.",
+    "تحديث قائمة اختبر حفظك وإضافة مستويات وأسئلة جديدة.",
     "تحسينات عامة في الأداء وتجربة الاستخدام."
   ],
   "whats_new_en": [
     "Added Allah's Beautiful Names with explanations of their meanings.",
     "Added a detailed description of Prophet Muhammad ﷺ.",
     "Improved voice Quran recitation and voice Tasbeeh.",
+    "Updated Test Your Memorization with new levels and questions.",
     "General performance and user experience improvements."
   ],
   "force_update": false,
